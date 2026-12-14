@@ -1,0 +1,4 @@
+[project]
+name = "sifan"
+version = "0.1.0"
+description = "sifan - int range for TOML files, in Python"
